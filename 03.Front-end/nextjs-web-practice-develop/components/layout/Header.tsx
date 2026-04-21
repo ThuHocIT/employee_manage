@@ -1,0 +1,35 @@
+import Link from 'next/link';
+import Image from 'next/image';
+
+const Header = () => {
+  return (
+    <nav className="nav-bar">
+      <div className="content-main">
+        <div className="d-flex">
+          <a className="navbar-brand">
+            <Image
+              className="nav-logo"
+              src="/assets/images/Logo-Luvina.svg"
+              title="Logo"
+              alt="logo"
+              width={104}
+              height={40}
+            />
+          </a>
+          <h5 className="title-brand mr-auto">Luvina Software</h5>
+          <ul className="navbar-nav flex-row d-flex">
+            <li className="nav-item">
+              <Link href="/logout">ログアウト</Link>
+            </li>
+            <li className="nav-item">
+              <Link href="/employees/adm002">トップ</Link>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  );
+};
+
+export default Header;
+

@@ -1,0 +1,73 @@
+{
+  "info": {
+    "_postman_id": "f1d6d8a3-7d8a-4f1d-a0f0-employee-list-api",
+    "name": "Employee API",
+    "description": "Login and list employees for the user-manage backend.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["login"]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if (pm.response.code === 200) {",
+              "  const body = pm.response.json();",
+              "  if (body.accessToken) {",
+              "    pm.environment.set('accessToken', body.accessToken);",
+              "  }",
+              "}"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "List Employees",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/employees?offset=0&limit=10&ord_employee_name=ASC&ord_certification_level=ASC&ord_end_date=ASC",
+          "host": ["{{baseUrl}}"],
+          "path": ["employees"],
+          "query": [
+            {"key": "offset", "value": "0"},
+            {"key": "limit", "value": "10"},
+            {"key": "ord_employee_name", "value": "ASC"},
+            {"key": "ord_certification_level", "value": "ASC"},
+            {"key": "ord_end_date", "value": "ASC"}
+          ]
+        }
+      }
+    }
+  ]
+}
+
+
