@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * certification.ts - Module goi API chung chi
  * @author nathu303
  * @since 1.0

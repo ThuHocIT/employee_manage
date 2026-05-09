@@ -169,7 +169,7 @@ export default function EmployeeListPage() {
           <div>Nguyễn Thị Mai Hương</div>
           <div>1983/07/08</div>
           <div>Phòng QAT</div>
-          <div>ntmhuong@luvina.net</div>
+          <div>ntmhuong@smartems.com</div>
           <div>0914326386</div>
           <div>Trình độ tiếng nhật cấp 4</div>
           <div>2011/07/08</div>

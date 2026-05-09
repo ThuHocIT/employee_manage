@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * department.ts - Module goi API phong ban
  * @author nathu303
  * @since 1.0

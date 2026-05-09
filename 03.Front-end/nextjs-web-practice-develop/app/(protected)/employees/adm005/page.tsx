@@ -1,8 +1,6 @@
 'use client';
 
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * page.tsx - Màn hình ADM005 (xác nhận cho chế độ thêm/sửa)
  * @author nathu303
  * @since 1.0

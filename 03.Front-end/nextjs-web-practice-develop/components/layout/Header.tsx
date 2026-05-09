@@ -9,14 +9,14 @@ const Header = () => {
           <a className="navbar-brand">
             <Image
               className="nav-logo"
-              src="/assets/images/Logo-Luvina.svg"
+              src="/assets/images/Logo-Smart.png"
               title="Logo"
               alt="logo"
               width={104}
               height={40}
             />
           </a>
-          <h5 className="title-brand mr-auto">Luvina Software</h5>
+          <h5 className="title-brand mr-auto">Smart EMS</h5>
           <ul className="navbar-nav flex-row d-flex">
             <li className="nav-item">
               <Link href="/logout">ログアウト</Link>

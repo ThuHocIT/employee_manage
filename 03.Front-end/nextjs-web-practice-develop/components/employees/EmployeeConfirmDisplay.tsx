@@ -1,8 +1,6 @@
 'use client';
 
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * EmployeeConfirmDisplay.tsx - Component hiển thị màn hình xác nhận cho ADM005
  * @author nathu303
  * @since 1.0

@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * useAdm002.ts - Hook quản lý màn hình ADM002
  * @author nathu303
  * @since 1.0

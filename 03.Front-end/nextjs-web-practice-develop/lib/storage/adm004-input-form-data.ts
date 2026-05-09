@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * adm004-input-form-data.ts - Tiện ích quản lý dữ liệu form nhập cho ADM004 (form nhân viên)
  * @author nathu303
  * @since 1.0

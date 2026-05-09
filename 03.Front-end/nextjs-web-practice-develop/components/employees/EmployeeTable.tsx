@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * EmployeeTable.tsx - Component bảng nhân viên
  * @author nathu303
  * @since 1.0

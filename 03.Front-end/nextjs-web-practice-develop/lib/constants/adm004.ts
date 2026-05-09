@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * adm004.ts - Các constants dùng chung cho màn hình ADM004
  * @author nathu303
  * @since 1.0

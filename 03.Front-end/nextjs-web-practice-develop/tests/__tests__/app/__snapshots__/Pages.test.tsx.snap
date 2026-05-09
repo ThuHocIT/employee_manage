@@ -335,7 +335,7 @@ exports[`Page Snapshots renders EmployeeDetailPage unchanged 1`] = `
           <div
             class="col-sm col-sm-10"
           >
-            	ntmhuong@luvina.net
+            	ntmhuong@smartems.com
           </div>
         </li>
         <li
@@ -1240,7 +1240,7 @@ exports[`Page Snapshots renders RootLayout unchanged 1`] = `
                 decoding="async"
                 height="50"
                 loading="lazy"
-                src="/assets/images/Logo-Luvina.svg"
+                src="/assets/images/Logo-Smart.png"
                 style="color: transparent;"
                 title="Logo"
                 width="100"
@@ -1249,7 +1249,7 @@ exports[`Page Snapshots renders RootLayout unchanged 1`] = `
             <h5
               class="title-brand mr-auto"
             >
-              Luvina Software
+              Smart EMS
             </h5>
             <ul
               class="navbar-nav flex-row d-flex"
@@ -1294,7 +1294,7 @@ exports[`Page Snapshots renders RootLayout unchanged 1`] = `
           class="content-main"
         >
           <p>
-            Copyright © 2026 ルビナソフトウエア株式会社. All rights reserved.
+            Copyright © 2026 Smart EMS. All rights reserved.
           </p>
         </div>
       </footer>

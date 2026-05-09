@@ -9,7 +9,7 @@ exports[`Layout Component Snapshots renders Footer unchanged 1`] = `
       class="content-main"
     >
       <p>
-        Copyright © 2026 ルビナソフトウエア株式会社. All rights reserved.
+        Copyright © 2026 Smart EMS. All rights reserved.
       </p>
     </div>
   </footer>
@@ -36,7 +36,7 @@ exports[`Layout Component Snapshots renders Header unchanged 1`] = `
             decoding="async"
             height="50"
             loading="lazy"
-            src="/assets/images/Logo-Luvina.svg"
+            src="/assets/images/Logo-Smart.png"
             style="color: transparent;"
             title="Logo"
             width="100"
@@ -45,7 +45,7 @@ exports[`Layout Component Snapshots renders Header unchanged 1`] = `
         <h5
           class="title-brand mr-auto"
         >
-          Luvina Software
+          Smart EMS
         </h5>
         <ul
           class="navbar-nav flex-row d-flex"

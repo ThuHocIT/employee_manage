@@ -1,8 +1,6 @@
 'use client';
 
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * EmployeeInputForm.tsx - Component form nhập liệu của ADM004
  * @author nathu303
  * @since 1.0

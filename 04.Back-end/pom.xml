@@ -8,7 +8,7 @@
         <version>2.7.8</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.luvina.la</groupId>
+    <groupId>com.smart.ems</groupId>
     <artifactId>user-manage</artifactId>
     <version>0.0.1</version>
     <name>User manager</name>

@@ -67,7 +67,7 @@ Import both files into Postman, set the environment to `Employee API Local`, cal
 ## Source code structure
 #### Source code java
     /java
-      /com.luvina.la
+      /com.smart.ems
         /config
           /jwt
         /controller

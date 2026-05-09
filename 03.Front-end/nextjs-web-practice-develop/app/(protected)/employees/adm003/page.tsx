@@ -39,7 +39,7 @@ export default function EmployeeDetailPage() {
           </li>
           <li className="form-group row d-flex">
             <label className="col-form-label col-sm-2">メールアドレス</label>
-            <div className="col-sm col-sm-10">	ntmhuong@luvina.net</div>
+            <div className="col-sm col-sm-10">	ntmhuong@smartems.com</div>
           </li>
           <li className="form-group row d-flex  bor-none">
             <label className="col-form-label col-sm-2">電話番号</label>

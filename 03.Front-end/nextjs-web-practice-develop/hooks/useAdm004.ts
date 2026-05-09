@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * useAdm004.ts - Hook quản lý màn hình ADM004 (chế độ thêm/sửa)
  * @author nathu303
  * @since 1.0

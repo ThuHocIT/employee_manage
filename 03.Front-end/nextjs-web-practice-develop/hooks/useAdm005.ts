@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * useAdm005.ts - Hook quản lý màn hình ADM005 (Confirm)
  * @author nathu303
  * @since 1.0

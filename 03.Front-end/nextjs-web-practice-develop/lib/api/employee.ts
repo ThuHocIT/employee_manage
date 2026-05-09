@@ -1,6 +1,4 @@
 /**
- * Copyright(C) 2026 Luvina Software Company
- *
  * employee.ts - Module gọi API nhân viên
  * @author nathu303
  * @since 1.0
